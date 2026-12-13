@@ -1,56 +1,204 @@
 # SalesVision – Sales Performance & Business Intelligence
 
-SalesVision is a local, interactive sales analytics and data storytelling app built with Streamlit. Upload a Superstore-style CSV or Excel workbook to explore sales, profit, time trends, products, regions, customers, discounts, shipping, and data quality. The app does not generate sample business results when no dataset is available.
+SalesVision is an interactive sales analytics and data storytelling application built using Python and Streamlit. It transforms Superstore sales data into meaningful business insights through interactive dashboards, KPIs, charts, and downloadable reports.
 
-## Problem and objectives
+## Project Overview
 
-Raw transaction exports are difficult to interpret consistently. SalesVision turns uploaded records into filterable KPIs, interactive visualizations, evidence-based findings, and a downloadable executive report. Its goals are to help users assess performance, locate profitable and loss-making areas, understand data quality, and frame practical next investigations.
+Raw sales transaction data can be difficult to understand and analyze. SalesVision helps users explore sales performance, profitability, product trends, regional performance, customer behavior, discounts, shipping, and data quality through an interactive dashboard.
+
+The application does not generate fake business results when no dataset is available.
 
 ## Features
 
-- Six dynamic KPIs: sales, profit, distinct orders, quantity, average order value, and profit margin.
-- Date, region, state, category, subcategory, customer segment, and ship mode filters.
-- Sales and profit trends, year comparisons, category and product rankings, geographic comparisons, customer contributions, and discount/profit relationships.
-- Automated findings calculated from the filtered data. Correlation is explicitly described as association, not causation.
-- Data quality reporting for missing values, duplicates, types, numeric summaries, coercion notes, and IQR outlier counts.
-- CSV downloads for filtered, normalized, and summary data; PDF executive report; chart PNG export through Plotly's chart toolbar where supported.
-- CSV and Excel upload with common Superstore column aliases.
+- Six dynamic KPIs: Total Sales, Total Profit, Total Orders, Quantity Sold, Average Order Value, and Profit Margin.
+- Interactive filters for date, region, state, category, subcategory, customer segment, and shipping mode.
+- Monthly sales and profit trends.
+- Product category and subcategory analysis.
+- Regional and customer performance analysis.
+- Discount and profitability analysis.
+- Automated business insights and recommendations.
+- Data quality analysis, including missing values, duplicates, data types, and outliers.
+- CSV and Excel dataset uploads.
+- CSV downloads and PDF executive report generation.
+- Interactive Plotly visualizations.
 
-## Technology stack
+## Technology Stack
 
-Python 3.11+, Streamlit, Pandas, NumPy, Plotly, OpenPyXL, and ReportLab.
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Plotly
+- OpenPyXL
+- ReportLab
 
 ## Dataset
 
-SalesVision accepts `.csv`, `.xlsx`, and `.xls`. At minimum, include `Sales` and `Profit`; `Order ID` supports distinct order counts. For full analysis, include order and ship dates, product, category, region/state, customer segment, quantity, discount, and ship mode. Common spacing and punctuation variations in column names are recognized. Missing or invalid values are reported; source records are not silently removed.
+**Dataset Name:** Superstore Sales Dataset
 
-If `data/Superstore.csv` is added to the project, it is intended as the default dataset. Otherwise, upload a dataset in the sidebar. This repository currently contains no bundled dataset.
+**Supported formats:** CSV, XLSX, XLS.
 
-## Installation and run
+The application supports common Superstore column variations and validates uploaded datasets before analysis.
+
+### Dataset Download
+
+<!-- Upload your Superstore.csv file to GitHub and add its link here. -->
+
+**Dataset:** [Add Superstore.csv Download Link Here](#)
+
+### Dataset Preview
+
+<!-- Add your dataset screenshot or preview here. -->
+
+![Superstore Dataset Preview](images/dataset-preview.png)
+
+## Dashboard Screenshots
+
+<!-- Upload your dashboard screenshots to the images folder and add them below. -->
+
+### 1. Executive Dashboard
+
+![Executive Dashboard](images/executive-dashboard.png)
+
+### 2. Sales Performance
+
+![Sales Performance](images/sales-performance.png)
+
+### 3. Product Analysis
+
+![Product Analysis](images/product-analysis.png)
+
+### 4. Regional Analysis
+
+![Regional Analysis](images/regional-analysis.png)
+
+### 5. Customer Analysis
+
+![Customer Analysis](images/customer-analysis.png)
+
+### 6. Profitability Analysis
+
+![Profitability Analysis](images/profitability-analysis.png)
+
+### 7. Data Quality
+
+![Data Quality](images/data-quality.png)
+
+### 8. Business Storytelling
+
+![Business Storytelling](images/business-storytelling.png)
+
+### 9. Reports and Downloads
+
+![Reports and Downloads](images/reports.png)
+
+## Project Report (PDF)
+
+The final Task 2 report contains:
+
+- Project overview and objectives.
+- Dataset description.
+- Technology stack.
+- Dashboard screenshots.
+- Key business findings.
+- Data storytelling.
+- Business recommendations.
+- Conclusion and interview questions.
+
+**Download Report:** [SalesVision Task 2 PDF Report](#)
+
+<!-- Upload your PDF to GitHub and replace the link above with its actual URL. -->
+
+## Installation and Execution
+
+### 1. Clone the repository
 
 ```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
+git clone https://github.com/YOUR_USERNAME/SuperStore.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd SuperStore
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Linux / macOS:
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+### 6. Run the application
+
+```bash
 streamlit run app.py
 ```
 
-## Dashboard screenshots
+Open the local URL provided by Streamlit in your browser.
 
-Run the app with a valid dataset, then capture the Executive Dashboard and Business Storytelling pages here.
+## Business Insights
 
-## Business insights
+SalesVision generates data-driven findings from the currently selected dataset and filters, including:
 
-The insights section calculates leaders and low performers from the current filtered records, including category and regional performance, monthly extremes, product performance, and discount/profit correlation when columns permit. Recommendations are investigation priorities and are accompanied by the figures that motivate them; they are not causal claims.
+- Highest revenue-generating category.
+- Most profitable category.
+- Best-performing region.
+- Top-selling products.
+- Loss-making products.
+- Monthly sales trends.
+- Customer segment contributions.
+- Discount and profitability relationships.
 
-## Project structure
+Recommendations are based on observed figures. Correlation is not treated as proof of causation.
+
+## Project Structure
 
 ```text
 SalesVision/
+│
 ├── app.py
 ├── requirements.txt
 ├── README.md
+│
+├── data/
+│   └── Superstore.csv
+│
+├── reports/
+│   └── SalesVision_Task2_Report.pdf
+│
+├── images/
+│   ├── dataset-preview.png
+│   ├── executive-dashboard.png
+│   ├── sales-performance.png
+│   ├── product-analysis.png
+│   ├── regional-analysis.png
+│   ├── customer-analysis.png
+│   ├── profitability-analysis.png
+│   ├── data-quality.png
+│   ├── business-storytelling.png
+│   └── reports.png
+│
 └── utils/
     ├── __init__.py
     ├── analytics.py
@@ -58,8 +206,25 @@ SalesVision/
     └── pdf_report.py
 ```
 
-## Future enhancements
+## Future Enhancements
 
-- Bundle a licensed Superstore source file and enable automatic local discovery.
-- Add automated app tests, richer geographic validation, and consistent report charts.
-- Add optional SQLite storage and configurable data refresh workflows.
+- Advanced sales forecasting.
+- Customer segmentation.
+- Automated scheduled reports.
+- Enhanced geographical visualizations.
+- Additional business intelligence metrics.
+- Cloud deployment.
+
+## Project Information
+
+**Project Name:** SalesVision – Sales Performance & Business Intelligence
+
+**Task:** Task 2 – Data Visualization and Storytelling
+
+**Domain:** Data Analytics
+
+**Developed Using:** Python, Streamlit, Pandas, NumPy, and Plotly
+
+---
+
+*SalesVision – Transforming Sales Data into Actionable Business Insights.*
