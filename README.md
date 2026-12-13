@@ -42,55 +42,9 @@ The application supports common Superstore column variations and validates uploa
 
 ### Dataset Download
 
-<!-- Upload your Superstore.csv file to GitHub and add its link here. -->
+**Dataset:** [](#)
 
-**Dataset:** [[Sample - Superstore.csv](https://github.com/user-attachments/files/36290496/Sample.-.Superstore.csv)](#)
-
-### Dataset Preview
-
-<!-- Add your dataset screenshot or preview here. -->
-
-![Superstore Dataset Preview](images/dataset-preview.png)
-
-## Dashboard Screenshots
-
-<!-- Upload your dashboard screenshots to the images folder and add them below. -->
-
-### 1. Executive Dashboard
-
-![Executive Dashboard](images/executive-dashboard.png)
-
-### 2. Sales Performance
-
-![Sales Performance](images/sales-performance.png)
-
-### 3. Product Analysis
-
-![Product Analysis](images/product-analysis.png)
-
-### 4. Regional Analysis
-
-![Regional Analysis](images/regional-analysis.png)
-
-### 5. Customer Analysis
-
-![Customer Analysis](images/customer-analysis.png)
-
-### 6. Profitability Analysis
-
-![Profitability Analysis](images/profitability-analysis.png)
-
-### 7. Data Quality
-
-![Data Quality](images/data-quality.png)
-
-### 8. Business Storytelling
-
-![Business Storytelling](images/business-storytelling.png)
-
-### 9. Reports and Downloads
-
-![Reports and Downloads](images/reports.png)
+<!-- Replace # with your actual GitHub dataset URL. -->
 
 ## Project Report (PDF)
 
@@ -99,7 +53,7 @@ The final Task 2 report contains:
 - Project overview and objectives.
 - Dataset description.
 - Technology stack.
-- Dashboard screenshots.
+- Dashboard explanations.
 - Key business findings.
 - Data storytelling.
 - Business recommendations.
@@ -107,7 +61,7 @@ The final Task 2 report contains:
 
 **Download Report:** [SalesVision Task 2 PDF Report](#)
 
-<!-- Upload your PDF to GitHub and replace the link above with its actual URL. -->
+<!-- Replace # with your actual GitHub PDF URL. -->
 
 ## Installation and Execution
 
@@ -186,18 +140,6 @@ SalesVision/
 │
 ├── reports/
 │   └── SalesVision_Task2_Report.pdf
-│
-├── images/
-│   ├── dataset-preview.png
-│   ├── executive-dashboard.png
-│   ├── sales-performance.png
-│   ├── product-analysis.png
-│   ├── regional-analysis.png
-│   ├── customer-analysis.png
-│   ├── profitability-analysis.png
-│   ├── data-quality.png
-│   ├── business-storytelling.png
-│   └── reports.png
 │
 └── utils/
     ├── __init__.py
