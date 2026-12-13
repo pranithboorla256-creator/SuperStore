@@ -42,7 +42,7 @@ The application supports common Superstore column variations and validates uploa
 
 ### Dataset Download
 
-**Dataset:** [](#)
+**Dataset:** [[Sample - Superstore.csv](https://github.com/user-attachments/files/36290594/Sample.-.Superstore.csv)](#)
 
 <!-- Replace # with your actual GitHub dataset URL. -->
 
