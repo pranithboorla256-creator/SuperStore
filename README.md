@@ -44,7 +44,7 @@ The application supports common Superstore column variations and validates uploa
 
 <!-- Upload your Superstore.csv file to GitHub and add its link here. -->
 
-**Dataset:** [Add Superstore.csv Download Link Here](#)
+**Dataset:** [[Sample - Superstore.csv](https://github.com/user-attachments/files/36290496/Sample.-.Superstore.csv)](#)
 
 ### Dataset Preview
 
