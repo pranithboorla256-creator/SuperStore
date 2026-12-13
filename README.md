@@ -59,7 +59,7 @@ The final Task 2 report contains:
 - Business recommendations.
 - Conclusion and interview questions.
 
-**Download Report:** [[SalesVision_Task2_Data_Visualization_Storytelling_Report.pdf](https://github.com/user-attachments/files/36290565/SalesVision_Task2_Data_Visualization_Storytelling_Report.pdf)](#)
+**Download Report:** [[SalesVision_Task2_Data_Visualization_Storytelling_Report.pdf](https://github.com/user-attachments/files/36290565/SalesVision_Task2_Data_Visualization_Storytelling_Report.pdf)]
 
 <!-- Replace # with your actual GitHub PDF URL. -->
 
